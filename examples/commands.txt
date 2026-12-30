@@ -1,0 +1,9 @@
+PING
+SET greeting "hello world"
+GET greeting
+INCR counter
+INCR counter
+LPUSH jobs task1
+RPUSH jobs task2
+LRANGE jobs 0 -1
+INFO
