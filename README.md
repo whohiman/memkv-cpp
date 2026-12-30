@@ -22,3 +22,6 @@ g++ -std=c++14 -O2 -Wall -Wextra -Iinclude src/*.cpp -o build/memkv_cli
 g++ -std=c++14 -O2 -Wall -Wextra -Iinclude -Itests tests/test_main.cpp $(ls src/*.cpp | grep -v main.cpp) -o build/memkv_tests
 ./build/memkv_tests
 ```
+## License
+
+MIT © 2026 whohiman
