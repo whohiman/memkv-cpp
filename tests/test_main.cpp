@@ -47,6 +47,7 @@ int main() {
   run_test_config();
   run_test_parser();
   run_test_engine();
+  run_test_extras();
 
   std::cout << "Ran " << memkv_test::checks() << " assertions, "
             << memkv_test::failures() << " failures.\n";
