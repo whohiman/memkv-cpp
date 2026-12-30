@@ -21,6 +21,7 @@
 #include "test_strings.hpp"
 #include "test_ttl.hpp"
 #include "test_wal.hpp"
+#include "test_extras.hpp"
 #include "test_zset.hpp"
 
 int main() {
